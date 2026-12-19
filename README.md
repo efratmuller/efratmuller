@@ -21,7 +21,7 @@ My research focuses on understanding the human gut microbiome and its role in he
 
 ### Research projects
 
-- [**The Canine Microbiome**](https://github.com/borenstein-lab/DAP-microbiome) — Analysis scripts accompanying the publication: Bamberger, T., Muller, E., Algavi, Y.M. et al. Mapping the canine gut microbiome: insights from the Dog Aging Project. _Nat Commun_ 17, 6602 (2026). https://doi.org/10.1038/s41467-026-73193-y
+- [**The Canine Microbiome**](https://github.com/borenstein-lab/DAP-microbiome) — Analysis scripts accompanying the publication: Bamberger, T., Muller, E., Algavi, Y.M. et al. Mapping the canine gut microbiome: insights from the Dog Aging Project. _Nat Commun_ 17, 6602 (2026). https://doi.org/10.1038/s41467-026-73193-y. A joint work with [@talbamberger](https://github.com/talbamberger) and [@yadidalgavi](https://github.com/yadidalgavi).
 
 ## Find me elsewhere
 
