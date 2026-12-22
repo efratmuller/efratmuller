@@ -9,7 +9,7 @@ My research focuses on understanding the human gut microbiome and its role in he
 
 - [**MAAMOUL**](https://github.com/borenstein-lab/MAAMOUL) — A method for detecting microbiome-metabolome alterations in disease using metabolic networks. Publication: https://doi.org/10.1093/bioinformatics/btag467
   
-- [**MintTea**](https://github.com/efratmuller/MintTea) — A method for detecting microbiome-metabolome alterations in disease using metabolic networks. Publication: https://doi.org/10.1038/s41467-024-46888-3
+- [**MintTea**](https://github.com/efratmuller/MintTea) — A method for identifying groups of correlated features across multiple omics that are jointly associated with disease. Publication: https://doi.org/10.1038/s41467-024-46888-3
 
 ### Metagenomics processing pipelines
 
